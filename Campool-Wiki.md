@@ -1,2 +1,2 @@
-# Campool Wiki
+# 목차
 * [📖 기능 정의](https://github.com/f-lab-edu/campool/wiki/Use-case)
