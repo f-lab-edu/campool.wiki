@@ -3,3 +3,6 @@
 
 ## 컨벤션
 * [커밋 메시지 스타일](https://blog.munilive.com/posts/my-git-commit-guide.html)
+* 이슈 템플릿 사용
+* PR 템플릿 사용
+* [Google Java Style](https://google.github.io/styleguide/javaguide.html) 준수
